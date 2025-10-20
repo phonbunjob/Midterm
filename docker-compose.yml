@@ -57,5 +57,6 @@ volumes:
   mysql_data:
 
 networks:
-  attractions_network:
+  restaurant_network:
     driver: bridge
+
